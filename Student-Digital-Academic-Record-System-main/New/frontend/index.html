@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record Vault</title>
+    <link rel="stylesheet" href="/New/CSS/index.css">
+</head>
+<body>
+    <!-- HEADER -->
+<header>
+    <!-- Logo -->
+    <div class="logo">
+        <img src="/New/img/logo.png" alt="SRV Logo" style="height:50px;">
+    </div>
+
+
+    
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul class="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            
+            <!-- Features Dropdown -->
+            <li class="dropdown">
+                <a href="#features">Features</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#secure-login">Secure Login</a></li>
+                    <li><a href="#record-storage">Academic Record Storage</a></li>
+                    <li><a href="#qr-verification">QR Certificate Verification</a></li>
+                    <li><a href="#progress-graph">Academic Progress Graph</a></li>
+                    <li><a href="#rbac">Role-Based Access</a></li>
+                    <li><a href="#timeline">Academic Timeline</a></li>
+                    <li><a href="#notifications">Notifications</a></li>
+                    <li><a href="#document-reminder">Document Reminder</a></li>
+                    <li><a href="#multi-language">Multi-Language Support</a></li>
+                    <li><a href="#scholarship">Scholarship Checker</a></li>
+                    <li><a href="#placement">Placement Records</a></li>
+                    <li><a href="#blockchain">Blockchain Certificates</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#timeline">Academic Timeline</a></li>
+            <li><a href="#login">Login</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>One Student – One Lifetime Academic Record</h1>
+    <p>Securely manage records from Play Group to Graduation</p>
+    <div class="buttons">
+    <a href="student.html"><button class="student">Student Login</button></a>
+    <a href="parent.html"><button class="parent">Parent Login</button></a>
+    <a href="admin.html"><button class="admin">Admin Login</button></a>
+</div>
+    <div class="hero-img">
+        <img src="/New/img/hero.png" alt="Student Image">
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about video-bg" id="about">
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="/New/Video/Study BG.mp4" type="video/mp4">
+    </video>
+
+    <!-- Content -->
+    <div class="about-content">
+        <h2>What is SRV?</h2>
+        <p>
+            Student Record Vault (SRV) is a digital platform for storing,
+            managing, and verifying academic records from Play Group to Graduation.
+            It centralizes all academic data, reduces paperwork, and ensures lifetime accessibility.
+        </p>
+
+        <div class="about-features">
+            <div class="feature">
+                <h3>📂 Lifetime Academic Records</h3>
+                <p>Each student's profile is maintained throughout their education journey.</p>
+            </div>
+            <div class="feature">
+                <h3>🔐 Secure & Role-Based Access</h3>
+                <p>Students, parents, and admins have controlled access.</p>
+            </div>
+            <div class="feature">
+                <h3>📊 Progress Visualization</h3>
+                <p>Performance shown using charts and timelines.</p>
+            </div>
+            <div class="feature">
+                <h3>✅ QR & Digital Verification</h3>
+                <p>Certificates can be verified digitally.</p>
+            </div>
+            <div class="feature">
+                <h3>🌐 Multi-Language Support</h3>
+                <p>Accessible in Marathi and English.</p>
+            </div>
+            <div class="feature">
+            <h3>🎓 Scholarship & Eligibility Checker</h3>
+            <p>Automatically identifies scholarship eligibility based on student data.</p>
+            </div>
+            
+            <div class="feature">
+            <h3>📦 Placement & Higher Studies Records</h3>
+            <p>Track student placements and higher studies after graduation.</p>
+            </div>
+
+            <div class="feature">
+            <h3>🕒 Academic Timeline</h3>
+            <p>Visual representation of the student's academic journey from Play Group to Graduation.</p>
+            </div>
+
+            
+        </div>
+    </div>
+
+</section>
+
+
+
+<section class="roles">
+    <div class="card" onclick="openPage('student.html')">
+        <h3>Student</h3>
+        <View records, certificates, progress/>
+    </div>
+
+    <div class="card" onclick="openPage('parent.html')">
+        <h3>Parent</h3>
+        <p>View student performance</p>
+    </div>
+
+    <div class="card" onclick="openPage('admin.html')">
+        <h3>Admin</h3>
+        <p>Manage and verify records</p>
+    </div>
+</section>
+
+
+
+<!-- TIMELINE -->
+<section class="timeline">
+    <h2>Academic Journey</h2>
+    <p>Play Group → Primary → Secondary → Graduation</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Student Record Vault</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+
+</body>
+</html>
+
+
+
